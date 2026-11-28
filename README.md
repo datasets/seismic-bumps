@@ -4,6 +4,8 @@ This is dataset about seismic bumps occurrences. This dataset contains csv
 file in which is only header and data rows with no additional information 
 about the dataset.
 
+This is a frozen snapshot and is no longer updated: the UCI source is a fixed benchmark dataset that does not change.
+
 ## Data
 
 Dataset is gathered from [seismic-bumps Data Set](https://archive.ics.uci.edu/ml/datasets/seismic-bumps)
