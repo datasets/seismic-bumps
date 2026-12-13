@@ -1,8 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/seismic-bumps"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-This is dataset about seismic bumps occurrences. This dataset contains csv
-file in which is only header and data rows with no additional information 
-about the dataset.
+Only one shift in 15 at a Polish coal mine (170 of 2,578) was followed by a dangerous high-energy tremor, but after shifts with three or more smaller tremors the rate was more than one in five, eight times that after quiet shifts. Each row summarises one eight-hour shift of seismic monitoring at two coal faces. It is used to train and test warning models for rare, dangerous events.
 
 This is a frozen snapshot and is no longer updated: the UCI source is a fixed benchmark dataset that does not change.
 
@@ -37,12 +35,12 @@ of increased seismic activity is therefore a matter of great practical importanc
 set is characterized by unbalanced distribution of positive and negative examples. In the data set there 
 are only 170 positive examples representing class 1.
 
-Instances: 2584 \
+Instances: 2584 in the source; 2578 here, after 6 repeated rows are removed \
 Attributes: 18 + class \
 Missing Attribute Values: None
-Class distribution: 
-* hazardous state" (class 1)    :  170  (6.6%)
-* non-hazardous state" (class 0): 2414 (93.4%) 
+Class distribution (this file): 
+* hazardous state (class 1)    :  170  (6.6%)
+* non-hazardous state (class 0): 2408 (93.4%) 
 
 
 Field descriptions:
