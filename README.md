@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/seismic-bumps"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Only one shift in 15 at a Polish coal mine (170 of 2,578) was followed by a dangerous high-energy tremor, but after shifts with three or more smaller tremors the rate was more than one in five, eight times that after quiet shifts. Each row summarises one eight-hour shift of seismic monitoring at two coal faces. It is used to train and test warning models for rare, dangerous events.
+Only one shift in 15 at a Polish coal mine (170 of 2,578) was followed by a dangerous high-energy tremor, but after shifts with three or more recorded tremors the rate was more than one in five, eight times that after quiet shifts. Each row summarises one eight-hour shift of seismic monitoring at two coal faces. It is used to train and test warning models for rare, dangerous events.
 
 This is a frozen snapshot and is no longer updated: the UCI source is a fixed benchmark dataset that does not change.
 

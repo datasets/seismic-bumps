@@ -1,7 +1,7 @@
 {
     "name": "seismic-bumps",
     "title": "Coal mine seismic hazard (seismic bumps)",
-    "description": "Only one shift in 15 at a Polish coal mine (170 of 2,578) was followed by a dangerous high-energy tremor, but after shifts with three or more smaller tremors the rate was more than one in five, eight times that after quiet shifts. Each row summarises one eight-hour shift of seismic monitoring at two coal faces. It is used to train and test warning models for rare, dangerous events.",
+    "description": "Only one shift in 15 at a Polish coal mine (170 of 2,578) was followed by a dangerous high-energy tremor, but after shifts with three or more recorded tremors the rate was more than one in five, eight times that after quiet shifts. Each row summarises one eight-hour shift of seismic monitoring at two coal faces. It is used to train and test warning models for rare, dangerous events.",
     "sources": [
         {
             "title": "UCI - Machine Learning Repository",
@@ -153,7 +153,7 @@
     "views": [
         {
             "name": "hazard-by-bumps",
-            "title": "Dangerous tremors were eight times as likely after shifts with three or more small ones",
+            "title": "Dangerous tremors were eight times as likely after shifts with three or more tremors",
             "description": "Share of shifts followed by a high-energy seismic bump (above 10,000 joules) in the next shift, by the number of seismic bumps recorded during the shift.",
             "resourceName": "seismic-bumps",
             "specType": "plot",
